@@ -1,0 +1,12 @@
+{
+  "name": "practica/consultoria-hernandez",
+  "description": "Practica Consultoria Hernandez - PHP + MySQL + PHPMailer",
+  "require": {
+    "phpmailer/phpmailer": "^6.9"
+  },
+  "config": {
+    "platform": {
+      "php": "8.2.0"
+    }
+  }
+}

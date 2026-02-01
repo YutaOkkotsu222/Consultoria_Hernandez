@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" role="img" aria-label="Consultoría Hernandez logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#1EA1C4"/>
+      <stop offset="1" stop-color="#147C97"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <rect x="6" y="10" width="40" height="40" rx="12" fill="url(#g)"/>
+    <path d="M18 38c6 6 16 6 22 0" stroke="#E9FBFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M18 22c6-6 16-6 22 0" stroke="#E9FBFF" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+    <circle cx="26" cy="30" r="3.5" fill="#E9FBFF"/>
+    <circle cx="38" cy="30" r="3.5" fill="#E9FBFF"/>
+    <g transform="translate(56, 18)" fill="#0B1220">
+      <text x="0" y="16" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Consultoría</text>
+      <text x="0" y="36" font-family="Segoe UI, Arial" font-size="18" font-weight="800">Hernandez</text>
+    </g>
+  </g>
+</svg>
